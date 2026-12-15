@@ -1,7 +1,7 @@
 import { Product } from "../models/Product.js";
 import { networkError, handleError } from "../utils/errorHandler.js";
 
-// Create a new product
+
 
 // Define an interface for the product data returned by the API
 interface ProductData {
